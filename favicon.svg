@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="findoraGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4c1d95" />
+      <stop offset="50%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <linearGradient id="findoraGlow" x1="20" y1="16" x2="44" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#ede9fe" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#findoraGrad)" />
+  <path
+    d="M32 13L47 19.5V31.2C47 41.2 40.6 49.4 32 52C23.4 49.4 17 41.2 17 31.2V19.5L32 13Z"
+    stroke="url(#findoraGlow)"
+    stroke-width="2.8"
+    stroke-linejoin="round"
+    fill="rgba(255,255,255,0.1)"
+  />
+  <circle cx="32" cy="31" r="8" stroke="#ffffff" stroke-width="2.5" />
+  <circle cx="32" cy="31" r="2.8" fill="#34d399" />
+  <path d="M32 19V23M32 39V43M20 31H24M40 31H44" stroke="#ddd6fe" stroke-width="2.2" stroke-linecap="round" />
+</svg>
